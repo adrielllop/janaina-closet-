@@ -1,0 +1,11 @@
+JANAINA CLOSET — ESPECIAL DE NATAL
+
+Para publicar no GitHub Pages:
+1. Extraia o ZIP.
+2. Abra a pasta janaina-closet-natal.
+3. Envie todos os arquivos desta pasta para a raiz do repositório do GitHub.
+4. Em Settings > Pages, selecione a branch principal e a pasta raiz.
+
+O site é estático e não precisa de instalação, banco de dados ou configuração de servidor. Os botões de WhatsApp usam os links wa.me fornecidos e abrem conversas no WhatsApp. O Instagram e o mapa também abrem os endereços enviados.
+
+Arquivos incluídos: index.html, logo.jpg, look-natalino.png e manus-routes.json. Todos ficam juntos na raiz, sem subpastas.
